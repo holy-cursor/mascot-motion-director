@@ -162,6 +162,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for a contribution checklist, [SECURITY.m
 - Animation is aimed at modern browsers; performance, aesthetics and accessibility require final human review.
 - Only use artwork you own or have rights to animate. This repository does **not** contain the Oerch owl artwork from the originating private project.
 
+## Author
+
+Made by [David Adeyemi](https://www.davidade.xyz/), known online as Saint. A motion designer and creative director who builds AI editing systems in code.
+
+Also from me: the [Remotion Effects Library](https://github.com/holy-cursor/Remotion-Effects-Library), 117 progress-driven motion effects for Remotion video, with a [live gallery](https://effects.davidade.xyz/).
+
+Notes on how I work: [Notes from the rabbit hole](https://www.davidade.xyz/notes), including [what a forward deployed editor actually does](https://www.davidade.xyz/what-is-a-forward-deployed-editor) and [hiring a motion designer who writes the code](https://www.davidade.xyz/hire-a-motion-designer-who-codes).
+
 ## License
 
 [MIT](LICENSE) for the skill, scripts and original sample. User-provided mascot artwork retains its own rights.
